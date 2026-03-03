@@ -1,0 +1,122 @@
+/* ============================================================
+   QUESTION ENGINE OS — Design Tokens
+   A cognitive operations console. Dense, warm, purposeful.
+   ============================================================ */
+
+:root {
+  /* ── Surface Layers (darkest → lightest) ── */
+  --qe-bg-root: #06090f;
+  --qe-bg-base: #0a0f1a;
+  --qe-bg-raised: #111827;
+  --qe-bg-overlay: #1a2332;
+  --qe-bg-hover: #1e2a3a;
+  --qe-bg-active: #243044;
+  --qe-bg-input: #0d1424;
+
+  /* ── Borders ── */
+  --qe-border-subtle: #1e293b;
+  --qe-border-default: #2a3a4e;
+  --qe-border-strong: #3b4f6b;
+  --qe-border-focus: #d97706;
+
+  /* ── Text ── */
+  --qe-text-primary: #e8edf5;
+  --qe-text-secondary: #94a3b8;
+  --qe-text-muted: #64748b;
+  --qe-text-disabled: #475569;
+  --qe-text-inverse: #06090f;
+
+  /* ── Accent — Warm Amber (cognition, intelligence) ── */
+  --qe-accent: #d97706;
+  --qe-accent-light: #f59e0b;
+  --qe-accent-dim: #92400e;
+  --qe-accent-bg: rgba(217, 119, 6, 0.1);
+  --qe-accent-bg-hover: rgba(217, 119, 6, 0.15);
+
+  /* ── Semantic Colors ── */
+  --qe-success: #10b981;
+  --qe-success-dim: #065f46;
+  --qe-success-bg: rgba(16, 185, 129, 0.1);
+  --qe-warning: #f59e0b;
+  --qe-warning-dim: #92400e;
+  --qe-warning-bg: rgba(245, 158, 11, 0.1);
+  --qe-error: #ef4444;
+  --qe-error-dim: #991b1b;
+  --qe-error-bg: rgba(239, 68, 68, 0.1);
+  --qe-info: #38bdf8;
+  --qe-info-dim: #075985;
+  --qe-info-bg: rgba(56, 189, 248, 0.1);
+
+  /* ── Status-specific ── */
+  --qe-running: #10b981;
+  --qe-paused: #f59e0b;
+  --qe-failed: #ef4444;
+  --qe-pending: #64748b;
+  --qe-completed: #10b981;
+
+  /* ── Typography ── */
+  --qe-font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --qe-font-mono: 'IBM Plex Mono', 'JetBrains Mono', 'Fira Code', monospace;
+
+  --qe-text-xs: 0.6875rem;   /* 11px */
+  --qe-text-sm: 0.75rem;     /* 12px */
+  --qe-text-base: 0.8125rem; /* 13px */
+  --qe-text-md: 0.875rem;    /* 14px */
+  --qe-text-lg: 1rem;        /* 16px */
+  --qe-text-xl: 1.25rem;     /* 20px */
+  --qe-text-2xl: 1.5rem;     /* 24px */
+  --qe-text-3xl: 1.875rem;   /* 30px */
+
+  --qe-leading-tight: 1.25;
+  --qe-leading-normal: 1.5;
+  --qe-leading-relaxed: 1.625;
+
+  --qe-weight-normal: 400;
+  --qe-weight-medium: 500;
+  --qe-weight-semibold: 600;
+  --qe-weight-bold: 700;
+
+  /* ── Spacing Scale ── */
+  --qe-space-1: 0.25rem;  /* 4px */
+  --qe-space-2: 0.5rem;   /* 8px */
+  --qe-space-3: 0.75rem;  /* 12px */
+  --qe-space-4: 1rem;     /* 16px */
+  --qe-space-5: 1.25rem;  /* 20px */
+  --qe-space-6: 1.5rem;   /* 24px */
+  --qe-space-8: 2rem;     /* 32px */
+  --qe-space-10: 2.5rem;  /* 40px */
+  --qe-space-12: 3rem;    /* 48px */
+
+  /* ── Radii ── */
+  --qe-radius-sm: 4px;
+  --qe-radius-md: 6px;
+  --qe-radius-lg: 8px;
+  --qe-radius-xl: 12px;
+  --qe-radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --qe-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --qe-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --qe-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --qe-shadow-glow: 0 0 20px rgba(217, 119, 6, 0.15);
+
+  /* ── Transitions ── */
+  --qe-transition-fast: 100ms ease;
+  --qe-transition-normal: 200ms ease;
+  --qe-transition-slow: 300ms ease;
+
+  /* ── Z-Index Layers ── */
+  --qe-z-base: 0;
+  --qe-z-dropdown: 100;
+  --qe-z-sticky: 200;
+  --qe-z-overlay: 300;
+  --qe-z-modal: 400;
+  --qe-z-toast: 500;
+  --qe-z-command: 600;
+
+  /* ── Layout ── */
+  --qe-sidebar-width: 220px;
+  --qe-sidebar-collapsed: 56px;
+  --qe-header-height: 48px;
+  --qe-content-max: 1400px;
+}
